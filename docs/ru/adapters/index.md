@@ -8,6 +8,7 @@
 
 | Адаптер                         | Импорт             | Результат             |
 | ------------------------------- | ------------------ | --------------------- |
+| [Astro](/ru/adapters/astro)     | `undevice/astro`   | `Astro.locals.device` |
 | [Express](/ru/adapters/express) | `undevice/express` | `res.locals.undevice` |
 | [Fastify](/ru/adapters/fastify) | `undevice/fastify` | `request.undevice`    |
 

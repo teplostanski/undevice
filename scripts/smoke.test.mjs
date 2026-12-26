@@ -100,6 +100,16 @@ it('runs a neutral ESM bundle with a custom crawler flag', async () => {
   }
 })
 
+it('exports the Astro adapter from the package subpath', async () => {
+  const { undevice, detectClient } = await import('undevice/astro')
+  const request = new Request('https://example.org', { headers: { 'User-Agent': 'iPhone' } })
+  const locals = {}
+  const response = new Response()
+  expect(await undevice()({ request, locals }, () => response)).toBe(response)
+  expect(locals.device.isMobile).toBe(true)
+  expect(detectClient().isUnknown).toBe(true)
+})
+
 it('exports the Express adapter from the package subpath', async () => {
   const { undevice } = await import('undevice/express')
   const middleware = undevice({ isRawClient: ['curl'] })
