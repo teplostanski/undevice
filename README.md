@@ -15,7 +15,7 @@ Works in Node.js, browsers, and edge runtimes without framework dependencies.
 - Cloudflare and CloudFront header support.
 - Custom detection flags.
 - Dependency-free.
-- Adapters: [Express](https://undevice.hacks.run/adapters/express), [Fastify](https://undevice.hacks.run/adapters/fastify).
+- Adapters: [Astro](https://undevice.hacks.run/adapters/astro), [Express](https://undevice.hacks.run/adapters/express), [Fastify](https://undevice.hacks.run/adapters/fastify).
 
 **[Documentation](https://undevice.hacks.run) · [Playground](https://undevice.hacks.run/playground)**
 
@@ -28,6 +28,7 @@ _Not affiliated with the [UnJS](https://unjs.io/) organization._
 - [Usage](#usage)
   - [Custom flags](#custom-flags)
 - [Adapters](#adapters)
+  - [Astro](#astro)
   - [Express](#express)
   - [Fastify](#fastify)
 - [CloudFront](#cloudfront)
@@ -93,6 +94,18 @@ device.isRawClient // true
 See [Custom flags](https://undevice.hacks.run/guide/custom-flags) for callbacks, exclusions, and more examples.
 
 ## Adapters
+
+### Astro
+
+```ts
+// src/middleware.ts
+import { undevice } from 'undevice/astro'
+
+export const onRequest = undevice()
+```
+
+Read `Astro.locals.device` on server-rendered routes. For static pages, call
+[`detectClient()`](https://undevice.hacks.run/adapters/astro) in a browser script.
 
 ### Express
 

@@ -1,6 +1,6 @@
 # API ядра и SSR
 
-Создайте детектор вне обработчика запроса, а результат храните в контексте конкретного запроса. Готовые адаптеры описаны на страницах [Express](/ru/adapters/express) и [Fastify](/ru/adapters/fastify).
+Создайте детектор вне обработчика запроса, а результат храните в контексте конкретного запроса. Готовые адаптеры описаны на страницах [Astro](/ru/adapters/astro), [Express](/ru/adapters/express) и [Fastify](/ru/adapters/fastify).
 
 ## API ядра с Express и Fastify
 

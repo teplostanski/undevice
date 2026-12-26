@@ -40,6 +40,7 @@ const sidebar = (ru = false) => {
       text: ru ? 'Адаптеры' : 'Adapters',
       items: [
         { text: ru ? 'Обзор' : 'Overview', link: `${prefix}/adapters/` },
+        { text: 'Astro', link: `${prefix}/adapters/astro` },
         { text: 'Express', link: `${prefix}/adapters/express` },
         { text: 'Fastify', link: `${prefix}/adapters/fastify` },
         { text: ru ? 'API ядра и SSR' : 'Core API and SSR', link: `${prefix}/guide/adapters` },

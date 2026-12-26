@@ -8,6 +8,7 @@ Adapters are included in `undevice` and support CDN headers and typed built-in a
 
 | Adapter                      | Import             | Result                |
 | ---------------------------- | ------------------ | --------------------- |
+| [Astro](/adapters/astro)     | `undevice/astro`   | `Astro.locals.device` |
 | [Express](/adapters/express) | `undevice/express` | `res.locals.undevice` |
 | [Fastify](/adapters/fastify) | `undevice/fastify` | `request.undevice`    |
 
