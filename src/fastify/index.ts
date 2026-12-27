@@ -7,6 +7,8 @@ import type {
 } from '../adapters/types.js'
 import { undevice as core, type UndeviceExtensions } from '../index.js'
 
+export type { UndeviceAdapter, UndeviceAdapterFlags, UndeviceAdapterResult }
+
 // Duplicated per adapter so augmentation affects only this adapter's custom flags.
 /** Extend this interface in the application to declare its custom boolean flags. */
 // biome-ignore lint/suspicious/noEmptyInterface: Public extension point for module augmentation.
