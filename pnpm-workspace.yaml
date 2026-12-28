@@ -5,16 +5,15 @@ minimumReleaseAgeExclude:
   - "@typescript/native"
   - "@teplostanski/biome-config"
   - localbadge@0.1.0 || 0.2.0-beta.1
-peerDependencyRules:
-  allowedVersions:
-    typescript: "6"
-
 overrides:
   "@types/markdown-it": "14.1.2"
+  "typescript:peer": "6"
   esbuild@<=0.24.2: ^0.25.0
   minimatch@>=7.0.0 <11.0.1: ^11.0.5
   "vitepress>vite": ^6.4.4
   "vitepress-plugin-llms>vite": ^6.4.4
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
 packageExtensions:
   "vitepress-plugin-llms@*":
     dependencies:
