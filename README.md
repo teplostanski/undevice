@@ -3,8 +3,8 @@
 [![version][npm-version-src]][npm-version-href]
 [![downloads][npm-downloads-src]][npm-downloads-href]
 [![license][npm-license-src]][npm-license-href]
-![coverage](.github/badges/coverage.svg)
-[![size][npm-size-src]][npm-size-href]
+[![coverage][coverage-src]][localbadge-coverage-href]
+[![core size][core-size-src]][localbadge-size-href]
 
 **Unified Device Detector**
 
@@ -96,6 +96,8 @@ See [Custom flags](https://undevice.hacks.run/guide/custom-flags) for callbacks,
 
 ### Express
 
+[![express adapter][express-adapter-src]][localbadge-size-href]
+
 ```ts
 import express from 'express'
 import { undevice } from 'undevice/express'
@@ -111,6 +113,8 @@ app.get('/device', (_req, res) => {
 See the [Express guide](https://undevice.hacks.run/adapters/express) for custom flags and TypeScript declarations.
 
 ### Fastify
+
+[![fastify adapter][fastify-adapter-src]][localbadge-size-href]
 
 ```ts
 import Fastify from 'fastify'
@@ -171,7 +175,14 @@ Inspired by [@nuxtjs/device](https://github.com/nuxt-modules/device).
 [npm-version-href]: https://npmx.dev/package/undevice
 [npm-downloads-src]: https://npmx.dev/api/registry/badge/downloads/undevice
 [npm-downloads-href]: https://npmx.dev/package/undevice
-[npm-size-src]: https://img.shields.io/bundlephobia/minzip/undevice?style=flat&label=size&labelColor=0a0a0a&color=a855f7
-[npm-size-href]: https://bundlephobia.com/package/undevice
 [npm-license-src]: https://npmx.dev/api/registry/badge/license/undevice
 [npm-license-href]: https://npmx.dev/package/undevice
+
+<!-- localbadge -->
+
+[coverage-src]: badges/coverage.svg
+[core-size-src]: badges/core-size.svg
+[express-adapter-src]: badges/express-adapter.svg
+[fastify-adapter-src]: badges/fastify-adapter.svg
+[localbadge-coverage-href]: https://github.com/teplostanski/localbadge#coverage
+[localbadge-size-href]: https://github.com/teplostanski/localbadge#bundle-size
