@@ -250,10 +250,10 @@ importers:
         version: 0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)
       typedoc-plugin-markdown:
         specifier: ^4.14.1
-        version: 4.14.1(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
+        version: 4.14.2(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
       typedoc-vitepress-theme:
         specifier: ^1.1.4
-        version: 1.1.4(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)))(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
+        version: 1.1.4(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)))(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
       typescript:
         specifier: npm:@typescript/typescript6@^6.0.2
         version: '@typescript/typescript6@6.0.2'
@@ -1204,8 +1204,8 @@ packages:
   '@shikijs/core@2.5.0':
     resolution: {integrity: sha512-uu/8RExTKtavlpH7XqnVYBrfBkUc20ngXiX9NSrBhOVZYv/7XQRKUyhtkeflY5QsxC0GbJThCerruZfsUaSldg==}
 
-  '@shikijs/core@4.8.2':
-    resolution: {integrity: sha512-rMESIYZqufQXLjyBv2L+wZyXLmzS7/GEs0+XMCbiVO9jEBSYWWXZ83HZvCMtJPyrDQ0yQgUafBGQQa2//Hd9Rg==}
+  '@shikijs/core@4.8.3':
+    resolution: {integrity: sha512-gMEJ06JRc3ENitcN/z47h/G1FhgqYmQx9CR67ByAfLW4sUXeXkMDW25N/BPSo/IhQKZpXN2ZtQ2V3JzYr8upSw==}
     engines: {node: '>=20'}
 
   '@shikijs/engine-javascript@2.5.0':
@@ -1223,8 +1223,8 @@ packages:
   '@shikijs/langs@3.23.0':
     resolution: {integrity: sha512-2Ep4W3Re5aB1/62RSYQInK9mM3HsLeB91cHqznAJMuylqjzNVAVCMnNWRHFtcNHXsoNRayP9z1qj4Sq3nMqYXg==}
 
-  '@shikijs/primitive@4.8.2':
-    resolution: {integrity: sha512-ZN7mPn4grhOTThKby24l8YcztnZ7WRxTTI3SNTGsdLN6htm6RCy4eA2EstpeMdP785lDNQUCN5AUIl/y6PJUrA==}
+  '@shikijs/primitive@4.8.3':
+    resolution: {integrity: sha512-3Hi50hRKxU4sZ90gIxTJB1WCKnYQgt8C28Q9Hmaj6smutqXd7Wk0Woo1xqOBVNsMYTz4EXoI3cOrjzein1emcw==}
     engines: {node: '>=20'}
 
   '@shikijs/themes@2.5.0':
@@ -1236,8 +1236,8 @@ packages:
   '@shikijs/transformers@2.5.0':
     resolution: {integrity: sha512-SI494W5X60CaUwgi8u4q4m4s3YAFSxln3tzNjOSYqq54wlVgz0/NbbXEb3mdLbqMBztcmS7bVTaEd2w0qMmfeg==}
 
-  '@shikijs/twoslash@4.8.2':
-    resolution: {integrity: sha512-tOEByngl76BFUjyDVDR9cqSyeKx2S/aBoZ6M6i4GtQWmZ1M2X43sjgPvTXYAPGEEmvNsgifDKjf/W6sU49udfA==}
+  '@shikijs/twoslash@4.8.3':
+    resolution: {integrity: sha512-ecap6xanAj39bOrhcdvc2Whghjt3sIQU7Ef2KfsRm9K8wpseA7LXwNif8oj+pn1U8hVKuAeRvpMuPeT5iSpReQ==}
     engines: {node: '>=20'}
     peerDependencies:
       typescript: '6'
@@ -1248,8 +1248,8 @@ packages:
   '@shikijs/types@3.23.0':
     resolution: {integrity: sha512-3JZ5HXOZfYjsYSk0yPwBrkupyYSLpAE26Qc0HLghhZNGTZg/SKxXIIgoxOpmmeQP0RRSDJTk1/vPfw9tbw+jSQ==}
 
-  '@shikijs/types@4.8.2':
-    resolution: {integrity: sha512-j1C8J7ZlbQSzjye9hN28dYqO5NZw4D3ri8MQ8GdAThSqpk7Ib1QEKaV6s9LB3RZJfwFGeH4CGnaIWX8pBG90yA==}
+  '@shikijs/types@4.8.3':
+    resolution: {integrity: sha512-VpkobmbZgIelQbgGlfK/l9F64d671VQTA3OT9yrtyQFGABVEo2B0QJ/kKDnCjGk7CpZWOqBhodAxDP7FGFLM8Q==}
     engines: {node: '>=20'}
 
   '@shikijs/vitepress-twoslash@2.5.0':
@@ -3237,8 +3237,8 @@ packages:
     resolution: {integrity: sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA==}
     engines: {node: '>= 18'}
 
-  typedoc-plugin-markdown@4.14.1:
-    resolution: {integrity: sha512-24XX0oqyBsjBIBNoSH4wbgQkouci/CmgmO1ZBSaVkrcflqXFL2PQ5zFOpkz+Ewow5xQ3q2You+wrcmilNepRKg==}
+  typedoc-plugin-markdown@4.14.2:
+    resolution: {integrity: sha512-noG7LyB7a9pv88DaGINvEg74wrc2SEMKntANgt8eI5siykGn+68YR5kb42Xflfd7eojNTTu6idPmPPdhV2IoIw==}
     engines: {node: '>= 18'}
     peerDependencies:
       typedoc: 0.28.x
@@ -4217,10 +4217,10 @@ snapshots:
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
 
-  '@shikijs/core@4.8.2':
+  '@shikijs/core@4.8.3':
     dependencies:
-      '@shikijs/primitive': 4.8.2
-      '@shikijs/types': 4.8.2
+      '@shikijs/primitive': 4.8.3
+      '@shikijs/types': 4.8.3
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
@@ -4249,9 +4249,9 @@ snapshots:
     dependencies:
       '@shikijs/types': 3.23.0
 
-  '@shikijs/primitive@4.8.2':
+  '@shikijs/primitive@4.8.3':
     dependencies:
-      '@shikijs/types': 4.8.2
+      '@shikijs/types': 4.8.3
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
@@ -4268,10 +4268,10 @@ snapshots:
       '@shikijs/core': 2.5.0
       '@shikijs/types': 2.5.0
 
-  '@shikijs/twoslash@4.8.2(@typescript/typescript6@6.0.2)(supports-color@10.2.2)':
+  '@shikijs/twoslash@4.8.3(@typescript/typescript6@6.0.2)(supports-color@10.2.2)':
     dependencies:
-      '@shikijs/core': 4.8.2
-      '@shikijs/types': 4.8.2
+      '@shikijs/core': 4.8.3
+      '@shikijs/types': 4.8.3
       twoslash: 0.3.10(@typescript/typescript6@6.0.2)(supports-color@10.2.2)
       typescript: '@typescript/typescript6@6.0.2'
     transitivePeerDependencies:
@@ -4287,14 +4287,14 @@ snapshots:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
-  '@shikijs/types@4.8.2':
+  '@shikijs/types@4.8.3':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
   '@shikijs/vitepress-twoslash@2.5.0(@typescript/typescript6@6.0.2)(supports-color@10.2.2)':
     dependencies:
-      '@shikijs/twoslash': 4.8.2(@typescript/typescript6@6.0.2)(supports-color@10.2.2)
+      '@shikijs/twoslash': 4.8.3(@typescript/typescript6@6.0.2)(supports-color@10.2.2)
       floating-vue: 5.4.0(vue@3.5.48(@typescript/typescript6@6.0.2))
       mdast-util-from-markdown: 2.1.0(supports-color@10.2.2)
       mdast-util-gfm: 3.1.0(supports-color@10.2.2)
@@ -6507,14 +6507,14 @@ snapshots:
       media-typer: 1.1.1
       mime-types: 3.0.2
 
-  typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)):
+  typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)):
     dependencies:
       typedoc: 0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)
 
-  typedoc-vitepress-theme@1.1.4(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)))(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)):
+  typedoc-vitepress-theme@1.1.4(typedoc-plugin-markdown@4.14.2(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)))(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)):
     dependencies:
       typedoc: 0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2)
-      typedoc-plugin-markdown: 4.14.1(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
+      typedoc-plugin-markdown: 4.14.2(typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2))
 
   typedoc@0.28.20(patch_hash=723021e6bc849f44eb0c6da42ac6c88e120c54ba9bd594b2029832b68e14865e)(@typescript/typescript6@6.0.2):
     dependencies:
